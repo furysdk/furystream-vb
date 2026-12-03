@@ -1,0 +1,4 @@
+Paste one of these into a post:
+
+[fs]AbC123xyz789[/fs]
+[fury]AbC123xyz789[/fury]

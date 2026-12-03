@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<product productid="furystream" active="1">
+	<title>FuryStream</title>
+	<description>Embed FuryStream videos with [fs]FILEID[/fs] or [fury]FILEID[/fury].</description>
+	<version>1.0.0</version>
+	<url>https://github.com/furysdk/furystream-vb</url>
+	<versioncheckurl>https://raw.githubusercontent.com/furysdk/furystream-vb/main/version.json</versioncheckurl>
+	<dependencies>
+		<dependency dependencytype="vbulletin" minversion="5.0.0" maxversion="" />
+	</dependencies>
+	<codes>
+	</codes>
+	<templates>
+	</templates>
+	<stylevardfns>
+	</stylevardfns>
+	<stylevars>
+	</stylevars>
+	<plugins>
+	</plugins>
+	<phrases>
+		<phrasetype name="Global" fieldname="global">
+			<phrase name="furystream_bbcode_title" date="1764790000" username="furystream" version="1.0.0"><![CDATA[FuryStream video]]></phrase>
+			<phrase name="furystream_bbcode_explanation" date="1764790000" username="furystream" version="1.0.0"><![CDATA[Embeds a FuryStream video by its file id (12 letters and digits).]]></phrase>
+		</phrasetype>
+	</phrases>
+	<options>
+	</options>
+	<helptopics>
+	</helptopics>
+	<cronentries>
+	</cronentries>
+	<faqentries>
+	</faqentries>
+	<bbcodes>
+		<bbcode>
+			<title>FuryStream video (fs)</title>
+			<bbcodetag>fs</bbcodetag>
+			<bbcodereplacement><![CDATA[<iframe src="https://furystream.com/embed/player?file={param}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen loading="lazy" referrerpolicy="origin" style="border:0;width:100%;aspect-ratio:16/9"></iframe>]]></bbcodereplacement>
+			<bbcodeexample><![CDATA[[fs]AbC123xyz789[/fs]]]></bbcodeexample>
+			<bbcodeexplanation><![CDATA[Embeds a FuryStream video by its file id.]]></bbcodeexplanation>
+			<twoparams>0</twoparams>
+			<buttonimage></buttonimage>
+		</bbcode>
+		<bbcode>
+			<title>FuryStream video (fury)</title>
+			<bbcodetag>fury</bbcodetag>
+			<bbcodereplacement><![CDATA[<iframe src="https://furystream.com/embed/player?file={param}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen loading="lazy" referrerpolicy="origin" style="border:0;width:100%;aspect-ratio:16/9"></iframe>]]></bbcodereplacement>
+			<bbcodeexample><![CDATA[[fury]AbC123xyz789[/fury]]]></bbcodeexample>
+			<bbcodeexplanation><![CDATA[Embeds a FuryStream video by its file id.]]></bbcodeexplanation>
+			<twoparams>0</twoparams>
+			<buttonimage></buttonimage>
+		</bbcode>
+	</bbcodes>
+</product>

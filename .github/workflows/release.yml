@@ -1,0 +1,25 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: '8.2', extensions: simplexml, dom }
+      - run: php tests/run.php
+      - run: sudo apt-get install -y libxml2-utils && xmllint --noout product-furystream.xml
+      - name: Build zip
+        run: |
+          mkdir -p dist
+          zip -j dist/furystream-vb-${GITHUB_REF_NAME}.zip product-furystream.xml README.md LICENSE CHANGELOG.md
+          cp product-furystream.xml dist/
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.zip
+            dist/product-furystream.xml
