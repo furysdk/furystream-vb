@@ -8,5 +8,5 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with: { php-version: '8.2', extensions: simplexml, dom }
       - run: php -l src/FuryStreamEmbed.php && php -l tests/run.php
-      - run: sudo apt-get install -y libxml2-utils && xmllint --noout product-furystream.xml
+      - run: python3 -c "import xml.dom.minidom as m; m.parse('product-furystream.xml')"
       - run: php tests/run.php
